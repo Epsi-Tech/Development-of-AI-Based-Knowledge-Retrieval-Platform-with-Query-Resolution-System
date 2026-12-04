@@ -1,7 +1,7 @@
 # Development-of-AI-Based-Knowledge-Retrieval-Platform-with-Query-Resolution-System
 # AI-Powered Intelligent Query Resolution System
 ### Infosys Internship Project • Complete Milestone 1–4 Enterprise Implementation
-**Lead Engineer:** Harshvardhan Raj | **Total Budget:** Exactly $0.00 (Zero paid APIs, no credit card required)
+**Lead Engineer:** Epsiba C | **Total Budget:** Exactly $0.00 (Zero paid APIs, no credit card required)
 
 ---
 
